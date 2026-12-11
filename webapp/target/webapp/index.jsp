@@ -124,22 +124,21 @@
                     <li>
                         <div class="box student">
                             <h3>Student</h3>
-                            <strong>Venkata Siva</strong>
-                            <strong>Koteswararao</strong>
+                            <strong>VENKATA</strong>
                         </div>
                     </li>
 
                     <li>
                         <div class="box student">
                             <h3>Student</h3>
-                            <strong>Subash</strong>
+                            <strong>SUBASH</strong>
                         </div>
                     </li>
 
                     <li>
                         <div class="box student">
                             <h3>Student</h3>
-                            <strong>Akarsha</strong>
+                            <strong>AKARSHA</strong>
                         </div>
                     </li>
                 </ul>
