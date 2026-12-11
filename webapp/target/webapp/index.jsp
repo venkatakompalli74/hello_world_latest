@@ -43,7 +43,7 @@
 
         .tutor {
             background: #2874a6;
-            color: white;
+            color: red;
             border-color: #1b4f72;
         }
 
