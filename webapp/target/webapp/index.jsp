@@ -125,6 +125,7 @@
                         <div class="box student">
                             <h3>Student</h3>
                             <strong>Venkata Siva</strong>
+                            <strong>Koteswararao</strong>
                         </div>
                     </li>
 
