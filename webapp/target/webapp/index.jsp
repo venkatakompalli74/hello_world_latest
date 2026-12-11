@@ -117,7 +117,7 @@
             <li>
                 <div class="box tutor">
                     <h3>Tutor</h3>
-                    <strong>Madhu</strong>
+                    <strong>MADHU</strong>
                 </div>
 
                 <ul>
