@@ -6,7 +6,7 @@
     <style>
         body {
             font-family: Arial, sans-serif;
-            background: #f0f4f8;
+            background: pink;
             text-align: center;
             padding: 30px;
         }
