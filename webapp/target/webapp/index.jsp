@@ -141,6 +141,12 @@
                             <strong>AKARSHA</strong>
                         </div>
                     </li>
+                    <li>
+                        <div class="box student">
+                            <h3>Student</h3>
+                            <strong>BHANU</strong>
+                        </div>
+                    </li>
                 </ul>
             </li>
         </ul>
